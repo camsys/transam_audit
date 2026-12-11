@@ -1,4 +1,4 @@
-- if can? :create, Asset
+- if can? :create, TransamAssetRecord
   - FileContentType.active.where.not(name: 'New Inventory').each do |fc|
     .btn-group
       = button_to create_template_uploads_path, :title => 'Export assets to template', :role => 'button', :class => "btn btn-default selected-action", :params => {:file_content_type_id => fc.id, :targets => ""} do
