@@ -1,3 +1,3 @@
 module TransamAudit
-  VERSION = "2.75.0-rc"
+  VERSION = "2.75.0"
 end
